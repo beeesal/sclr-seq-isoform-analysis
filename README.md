@@ -1,4 +1,4 @@
-# Single-cell long-read sequencing analysis — scmixology2
+# Single-cell long-read sequencing analysis
 
 Companion code for the book chapter **"Computational Analysis of Single-Cell
 Long-Read Sequencing Data"** (S. Bhatia & U. Schmitz), *RNA Bioinformatics*,
