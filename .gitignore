@@ -1,0 +1,47 @@
+# ---- large data / references (never commit) ----
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bam.bai
+*.bai
+*.fa
+*.fasta
+*.2bit
+*.mmi
+*.db
+# CTAT genome library + containers (tens of GB)
+**/ctat_genome_lib*/
+**/*.plug-n-play*
+*.sif
+*.simg
+*.tar.gz
+*.tgz
+
+# ---- analysis outputs / intermediates ----
+*.rds
+*.h5ad
+results/
+sqanti_out*/
+spl_isoquant*/
+**/OUT/
+*.log
+logs/
+Rplots.pdf
+
+# ---- generated figures (commit final ones deliberately if wanted) ----
+*.pdf
+# (allow committing figure PNGs explicitly; comment the next line to track them)
+# *.png
+
+# ---- language / editor cruft ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+.vscode/
+.idea/
