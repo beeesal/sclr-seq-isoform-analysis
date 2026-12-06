@@ -169,3 +169,23 @@ If you use this code, please cite the chapter:
 
 and the underlying tools (spl-IsoQuant, SQANTI3, satuRn, IsoformSwitchAnalyzeR,
 scisorseqR, ctat-LR-fusion, flexiplex, scanpy), as listed in the chapter.
+
+## Setup
+
+Two environments cover the workflow:
+
+1. **Python** (clustering inputs, per-cell matrices, QC, fusion attribution):
+   ```bash
+   conda env create -f environment.yml
+   conda activate sclr-seq
+   ```
+2. **R** (clustering, differential transcript usage, switch consequences):
+   ```bash
+   Rscript setup_R.R
+   ```
+
+Command-line tools (spl-IsoQuant, SQANTI3, minimap2, samtools, flexiplex,
+ctat-LR-fusion) are installed separately per their own documentation.
+
+Script paths are **relative** — run scripts from the repository root, or edit the
+path variables at the top of each script to point at your data.
